@@ -1,5 +1,5 @@
 .header {
-  background: #0d141a;
+  background: transparent;
   position: fixed;
   width: 100%;
   top: 0;
@@ -7,6 +7,10 @@
 
   @include media(desktop) {
   }
+}
+
+.header-context {
+  background: #477c55;
 }
 
 .header-bg-wrapper {
@@ -57,7 +61,7 @@
 
 .header-logo-img {
   @include media(desktop) {
-    min-width: 196px;
+    min-width: 226px;
   }
 }
 
@@ -67,30 +71,29 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 85px;
   }
 }
 
 .nav-list-link {
-  border: 1px solid #6fafb7;
-  border-radius: 100px;
-  padding: 10px 16px;
   font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 20px;
+  font-weight: 400;
+  font-size: 16px;
   line-height: 1.5;
-  color: #fff;
+  text-transform: uppercase;
+  color: #2e2e2e;
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: color 0.3s ease-in-out, background 0.3s ease-in-out;
+  transition:
+    color 0.3s ease-in-out,
+    background 0.3s ease-in-out;
 
   &:hover,
   &:focus,
   &:active,
   &.active {
-    background: #6fafb7;
-    color: #0f1217;
+    color: #477c55;
   }
 }
 

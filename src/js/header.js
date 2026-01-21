@@ -16,6 +16,7 @@ function onMenuButtonClick() {
   menuBtn.classList.add('closed');
   closeContextBtn.classList.add('is-open');
   headerWrapper.classList.add('header-bg-wrapper-context');
+  header.classList.add('header-context');
 
   contextMenu.addEventListener('click', onContextMenuLinkClick);
   closeContextBtn.addEventListener('click', onCloseContextButtonClick);
@@ -28,6 +29,7 @@ function onCloseContextButtonClick() {
   closeContextBtn.classList.remove('is-open');
   menuBtn.classList.remove('closed');
   headerWrapper.classList.remove('header-bg-wrapper-context');
+  header.classList.remove('header-context');
 
   contextMenu.removeEventListener('click', onContextMenuLinkClick);
   closeContextBtn.removeEventListener('click', onCloseContextButtonClick);
