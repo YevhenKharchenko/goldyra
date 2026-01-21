@@ -1,45 +1,49 @@
-.concept-section {
+.gameplay-section {
 }
 
-.concept-bg-wrapper {
+.gameplay-bg-wrapper {
   padding-top: 80px;
+  padding-bottom: 80px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 150px;
+    padding-top: 160px;
+    padding-bottom: 163px;
     max-width: 1440px;
+    position: relative;
   }
 }
 
-.concept-container {
+.gameplay-container {
   @include media(desktop) {
   }
 }
 
-.concept-title {
+.gameplay-title {
   @include media(desktop) {
   }
 }
 
-.concept-content-wrapper {
+.gameplay-content-wrapper {
   @include media(desktop) {
     display: flex;
-    align-items: end;
+    align-items: start;
+    justify-content: end;
+    gap: 237px;
   }
 }
 
-.concept-img-wrapper {
+.gameplay-img-wrapper {
   margin-bottom: 20px;
 
   @include media(desktop) {
     margin-bottom: 0;
-    order: 1;
   }
 }
 
-.concept-img {
+.gameplay-img {
   margin-left: auto;
   margin-right: auto;
 
@@ -48,68 +52,29 @@
   }
 }
 
-.concept-text {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 1.5;
-  color: #fff;
-  margin-bottom: 20px;
-
-  @include media(desktop) {
-    font-size: 24px;
-    max-width: 522px;
-    margin-bottom: 0;
-    margin-left: auto;
-    order: 3;
-  }
-}
-
-.concept-bottom-wrapper {
-  @include media(desktop) {
-    margin-left: 20px;
-    order: 2;
-  }
-}
-
-.concept-bottom-subtitle {
-  font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 1.5;
-  text-transform: capitalize;
-  color: #fff;
-  margin-bottom: 20px;
-
-  @include media(desktop) {
-  }
-}
-
-.concept-example-text {
+.gameplay-text {
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  text-transform: capitalize;
-  color: #fff;
+  color: #2e2e2e;
 
   @include media(desktop) {
+    max-width: 630px;
   }
 }
 
-.concept-bottom-example-text {
-  margin-top: 8px;
-
-  @include media(desktop) {
-    margin-top: 12px;
-  }
+.gameplay-text-span {
+  font-weight: 700;
 }
 
-.concept-desk-img {
+.gameplay-desk-img {
   display: none;
 
   @include media(desktop) {
     display: block;
-    margin-top: 19px;
+    position: absolute;
+    bottom: 135px;
+    left: 445px;
   }
 }
